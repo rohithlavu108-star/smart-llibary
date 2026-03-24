@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏛️ Smart Library</h1>
+    
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search books by title/author..." />
+      <button onclick="searchBooks()">Search</button>
+      
+      <div class="genres">
+        <button onclick="recommend('Fiction')">Fiction</button>
+        <button onclick="recommend('Programming')">Programming</button>
+        <button onclick="recommend('Dystopian')">Dystopian</button>
+        <button onclick="recommend('Finance')">Finance</button>
+        <button onclick="recommend('History')">History</button>
+      </div>
+    </div>
+    
+    <div id="books-list"></div>
+    <div id="status"></div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
+
